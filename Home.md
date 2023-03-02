@@ -1,1 +1,1 @@
-Welcome to the autoFRET wiki!
+** Welcome to the autoFRET wiki!
