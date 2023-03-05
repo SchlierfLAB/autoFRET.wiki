@@ -43,3 +43,7 @@ Your new environment has the name “pyBATVIZ_ENV” (can be changed afterwards 
 •	Cv2 (https://pypi.org/project/opencv-python/)
 
 •	Joblib (https://joblib.readthedocs.io/en/latest/)
+
+•	Zaber Motion Library (https://gitlab.com/ZaberTech/zaber-motion-lib)
+
+•	pySerial (https://github.com/pyserial/pyserial)
