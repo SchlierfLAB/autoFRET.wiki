@@ -34,11 +34,17 @@ Your new environment has the name “pyBATVIZ_ENV” (can be changed afterwards 
 
 •	Pandas (https://pandas.pydata.org)
 
-•	Matplotlib (https://matplotlib.org)
-
 •	PyQt (https://www.qt.io)
 
+•	Watchdog (https://github.com/gorakhargosh/watchdog)
+
+•	Numba (https://numba.pydata.org)
+
 •	Scipy (https://scipy.org)
+
+•	Matplotlib (https://matplotlib.org)
+
+•	Joblib (https://joblib.readthedocs.io/en/latest/)
 
 •	Cv2 (https://pypi.org/project/opencv-python/)
 
