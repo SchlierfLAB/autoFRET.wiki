@@ -15,7 +15,12 @@ $ python autoinstall.py
 Note, that "autoinstall.py" is only compatible to macOS and Windows!
 
 ## Creating an environment from .yml files
-To help you creating your own anaconda environment we provide two environment files (Windows and Mac). To set up an autoFRET environment simply open the terminal and navigate to the requirements folder of the tool. Subsequently, enter: 
+To help you creating your own anaconda environment we provide two environment files for Windows and macOS:
+
+* **Windows_enviroment_Bat_T.yml**
+* **Mac_enviroment_Bat_T.yml**
+
+To set up an autoFRET environment simply open the terminal and navigate to the requirements folder of the tool. Subsequently, enter: 
 
 ```bash
 $ conda env create --name pyBatTreeENV --file <envirnment.yml>
