@@ -5,7 +5,14 @@ The autoFRET Python software package consists of three individual applications f
 autoFRET was developed and tested on macOS Monterey and Windows 10 and should be executable on most of the systems. The software is not precompiled (in progress) and does therefore require a Python compiler. Using anaconda (https://anaconda.org) as the package manager is highly recommended. 
 
 ## Quick install
-If you have a Python compiler and Anaconda up and running on your system the easiest way to install all packages is to run "autoinstall.py". Note, that "autoinstall.py" is only compatible to macOS and Windows! Please contact us, if the script is not compiling. 
+If you have a Python compiler and Anaconda up and running on your system the easiest way to install all packages is to run "autoinstall.py". Therefore, open the Anaconda prompt window and navigate to the software folder. Enter:
+
+```bash
+$ python autoinstall.py
+
+```
+
+Note, that "autoinstall.py" is only compatible to macOS and Windows! Please contact us, if the script is not compiling. 
 
 ## Creating an environment from .yml files
 To help you creating your own anaconda environment we provide two environment files (Windows and Mac). To set up an autoFRET environment simply open the terminal and navigate to the requirements folder of the tool. Subsequently, enter: 
