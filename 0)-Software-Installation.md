@@ -5,7 +5,7 @@ The autoFRET Python software package consists of three individual applications f
 autoFRET was developed and tested on macOS Monterey and Windows 10 and should be executable on most of the systems. The software is not precompiled (in progress) and does therefore require a Python compiler. Using anaconda (https://anaconda.org) as the package manager is highly recommended. 
 
 ## Quick install
-If you have a Python compiler and Anaconda up and running on your system the easiest way to install all packages is to run "autoinstall.py". Therefore, open the Anaconda Powershell Prompt and navigate to the software folder. Subsequently, enter:
+If you have a Python compiler and Anaconda up and running on your system the easiest way to install all packages is to run "autoinstall.py". Therefore, open the Anaconda Powershell Prompt (or the terminal) and navigate to the software folder. Subsequently, enter:
 
 ```bash
 $ python autoinstall.py
@@ -20,7 +20,7 @@ To help you creating your own anaconda environment we provide two <environment.y
 * **Windows_enviroment_Bat_T.yml**
 * **Mac_enviroment_Bat_T.yml**
 
-To set up an autoFRET environment simply open the terminal and navigate to the requirements folder of the software. Subsequently, enter: 
+To set up an autoFRET environment simply open the Anaconda Powershell Prompt (or the terminal) and navigate to the requirements folder of the software. Subsequently, enter: 
 
 ```bash
 $ conda env create --name pyBATVIZ_ENV --file <environment.yml>
