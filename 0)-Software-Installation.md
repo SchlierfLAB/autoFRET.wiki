@@ -4,7 +4,7 @@
 The autoFRET Python software package consists of three individual applications for hardware control of single- or multiwell measurements (pyMULTI), single-molecule data analysis of raw data (pyBAT_otf/pyBAT), and inspection of analysis results (pyVIZ).
 
 ## Compatibility 
-This software was developed and tested on macOS Monterey and Windows 10. Since all routines are Python-based, they should be executable on most of the systems. The software is not precompiled and does therefore require a python compiler. Using anaconda (https://anaconda.org) as the package manager his highly recommended. 
+This software was developed and tested on macOS Monterey and Windows 10 and should be executable on most of the systems. The software is not precompiled and does therefore require a python compiler. Using anaconda (https://anaconda.org) as the package manager is highly recommended. 
 
 ## Installing FRET Data Analysis
 
