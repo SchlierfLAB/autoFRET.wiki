@@ -26,7 +26,7 @@ To set up an autoFRET environment simply open the terminal and navigate to the r
 $ conda env create --name pyBatTreeENV --file <envirnment.yml>
 
 ```
-Your new environment has the name “pyBatTreeENV” (can be changed afterwards or while installing from the file). Note that instead of navigating to the file you can give as well a full path as the last statement in the bash command. 
+Your new environment has the name “pyBATVIZ_ENV” (can be changed afterwards or while installing from the file). Note that instead of navigating to the file you can give as well a full path as the last statement in the bash command. 
 
 ## List of required nonstandard packages
 
@@ -43,6 +43,3 @@ Your new environment has the name “pyBatTreeENV” (can be changed afterwards 
 •	Cv2 (https://pypi.org/project/opencv-python/)
 
 •	Joblib (https://joblib.readthedocs.io/en/latest/)
-
-## Note
-A development of a precompiled version of the suite is still in progress.
