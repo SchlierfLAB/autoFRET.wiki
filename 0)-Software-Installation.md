@@ -1,10 +1,10 @@
-# FRET Data Analysis python
+# autoFRET suite
 
-## About FRET Data Analysis 
-FRET Data Analysis is a Python-based software that allows the user to visualize his own Förster Resonance Energy Transfer (FRET) data and extract the relevant information of the bursts. The software is capable of analyzing and visualizing multi-well FRET measurements. The program is parallelized to decrease analysis times. 
+## About autoFRET
+The autoFRET Python software package consists of three individual applications for hardware control of single- or multiwell measurements (pyMULTI), single-molecule data analysis of raw data (pyBAT_otf/pyBAT), and inspection of analysis results (pyVIZ).
 
 ## Compatibility 
-This software was developed and tested on macOS Monterey and Windows 10. Still it is expected to be executable on most systems. The software is not precompiled and does therefore require a python compiler. Using anaconda (https://anaconda.org) as the package manager his highly recommended. 
+This software was developed and tested on macOS Monterey and Windows 10. Since all routines are Python-based, they should be executable on most of the systems. The software is not precompiled and does therefore require a python compiler. Using anaconda (https://anaconda.org) as the package manager his highly recommended. 
 
 ## Installing FRET Data Analysis
 
