@@ -6,10 +6,6 @@ The autoFRET Python software package consists of three individual applications f
 ## Compatibility 
 This software was developed and tested on macOS Monterey and Windows 10 and should be executable on most of the systems. The software is not precompiled and does therefore require a python compiler. Using anaconda (https://anaconda.org) as the package manager is highly recommended. 
 
-## Installing FRET Data Analysis
-
-Note: A precompiled version of the whole program is work in progress.
-
 ### Quick install
 If you have a python compiler and Anaconda installed on your system the easiest way to install all packages is to just run the autoinstall.py file. Note that this script is in an early development state and my not compile. It is furthermore only compatible with macOS and Windows. 
 
@@ -37,3 +33,6 @@ Your new environment has the name “pyBatTreeENV” (can be changed afterwards 
 •	Cv2 (https://pypi.org/project/opencv-python/)
 
 •	Joblib (https://joblib.readthedocs.io/en/latest/)
+
+## Note
+A development of a precompiled version of the suite is still in progress.
