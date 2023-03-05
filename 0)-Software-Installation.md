@@ -23,7 +23,7 @@ To help you creating your own anaconda environment we provide two environment fi
 To set up an autoFRET environment simply open the terminal and navigate to the requirements folder of the tool. Subsequently, enter: 
 
 ```bash
-$ conda env create --name pyBATVIZ_ENV --file <envirnment.yml>
+$ conda env create --name pyBATVIZ_ENV --file <environment.yml>
 
 ```
 Your new environment has the name “pyBATVIZ_ENV” (can be changed afterwards or while installing from the file). Note that instead of navigating to the file you can give as well a full path as the last statement in the bash command. 
