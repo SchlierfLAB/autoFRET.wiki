@@ -10,7 +10,7 @@ This software was developed and tested on macOS Monterey and Windows 10 and shou
 If you have a Python compiler and Anaconda up and running on your system the easiest way to install all packages is to run "autoinstall.py". Note, that "autoinstall.py" is only compatible to macOS and Windows! Please contact us, if the script is not compiling. 
 
 ## Create an environment from .yml files
-To help you creating your own anaconda environment we provide two environment files (Windows and Mac). To set up a FRET Data Analysis environment simply open the terminal and navigate to the requirements folder of the tool. After just enter: 
+To help you creating your own anaconda environment we provide two environment files (Windows and Mac). To set up an autoFRET environment simply open the terminal and navigate to the requirements folder of the tool. Subsequently, enter: 
 
 ```bash
 $ conda env create --name pyBatTreeENV --file <envirnment.yml>
