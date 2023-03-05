@@ -2,7 +2,7 @@
 
 ## Quickstart 
 
-pyVIZ is part of our smFRET ecosystem. For install information please refer to the main page (pyBAT page). The auto installer and .yml files are suitable for both programs (pyBAT/pyVIZ).
+pyVIZ is part of our autoFRET software suite. Install information can be found on the main page (pyBAT page). The auto installer and .yml files are suitable for pyBAT and pyVIZ.
 
 ## Importing Data 
 
