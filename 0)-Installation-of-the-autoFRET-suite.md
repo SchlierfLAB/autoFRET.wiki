@@ -1,4 +1,4 @@
-## autoFRET Python software package
+## About autoFRET
 The autoFRET Python software package consists of three individual applications for hardware control of single- or multiwell measurements (**pyMULTI**), single-molecule data analysis of raw data (**pyBAT_otf/pyBAT**), and inspection of analysis results (**pyVIZ**).
 
 ## Compatibility 
