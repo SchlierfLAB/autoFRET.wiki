@@ -12,7 +12,7 @@ $ python autoinstall.py
 
 ```
 
-Note, that "autoinstall.py" is only compatible to macOS and Windows! Please contact us, if the script is not compiling. 
+Note, that "autoinstall.py" is only compatible to macOS and Windows!
 
 ## Creating an environment from .yml files
 To help you creating your own anaconda environment we provide two environment files (Windows and Mac). To set up an autoFRET environment simply open the terminal and navigate to the requirements folder of the tool. Subsequently, enter: 
