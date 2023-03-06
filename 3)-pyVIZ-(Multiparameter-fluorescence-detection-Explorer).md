@@ -1,6 +1,6 @@
 # Multi Well FRET measurement evaluation tool
 
-## Quickstart 
+## **About pyVIZ**
 
 pyVIZ is the third part of the autoFRET software suite. Install information can be found on the main page (pyBAT page). The auto installer and .yml files are suitable for pyBAT and pyVIZ.
 
