@@ -26,7 +26,7 @@ A specific single well can be selected with the slider at the bottom. It is also
 
 #### Settings 
 
-1 | ALEX-2CDE | explain
+| **ALEX-2CDE** | explain
 
 2 | FRET-2CDE | explain 
 
