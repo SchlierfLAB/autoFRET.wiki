@@ -14,7 +14,7 @@ $ python autoinstall.py
 
 Note, that "autoinstall.py" is only compatible to macOS and Windows!
 
-## Creating an environment from .yml files
+## Alternatively creating an environment from .yml files
 To help you creating your own anaconda environment we provide two <environment.yml> files for Windows and macOS:
 
 * **Windows_enviroment_Bat_T.yml**
