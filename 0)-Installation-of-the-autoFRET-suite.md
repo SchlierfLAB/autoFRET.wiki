@@ -40,7 +40,7 @@ or
 $ conda env create --name pyBATVIZ_ENV --file pyBATVIZ_ENV.yml
 
 ```
-Your new environment has the name “pyBATVIZ_ENV” (can be changed afterwards or while installing from the file). Note that instead of navigating to the file you can give as well a full path as the last statement in the bash command. 
+Note, that instead of navigating to the file you can also add the full path in the last statement of the bash command. 
 
 ## Install pyMULTI
 
