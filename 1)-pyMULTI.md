@@ -4,7 +4,8 @@ The measurement GUI pyMULTI, the user can select measurement wells, can choose t
 
 ## pyMULTI Layout 
 
-![image](https://user-images.githubusercontent.com/91248594/223433500-4c18a163-f492-4748-8e73-432c30f837b3.png)
+![image](https://user-images.githubusercontent.com/91248594/223433641-83124e53-b7c2-488f-b1b3-c35ff816ee4f.png)
+
 
 
 
