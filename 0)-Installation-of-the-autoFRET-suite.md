@@ -44,7 +44,7 @@ Additional required libraries:
 - zaber-motion (https://anaconda.org/conda-forge/zaber-motion) 
 
 
-If you want to create a virtual environment to just use pyMULTI you can use the provided autoinstallMULTI.py script or install all required libraries from the Zaber_ENV.yml file provided in the requirements folder. To do so open the terminal (MacOS) or the Conda CMD prompt (Windows) and type the following command while your working directory is the requirements folder: 
+If you want to create a virtual environment to just use pyMULTI (e.g. on a dedicated measurement system) you can use the provided autoinstallMULTI.py script or install all required libraries from the Zaber_ENV.yml file provided in the requirements folder. To do so open the terminal (MacOS) or the Conda CMD prompt (Windows) and type the following command while your working directory is the requirements folder: 
 
 ```bash
 $ conda env create --name pyMULTI_ENV --file Zaber_ENV.yml
