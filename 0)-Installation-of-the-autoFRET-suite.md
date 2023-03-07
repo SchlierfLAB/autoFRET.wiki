@@ -12,7 +12,7 @@ $ python autoinstall.py
 
 ```
 
-Note, that "autoinstall.py" is only compatible to macOS and Windows!
+The installer creates automatically a the **pyBATVIZ_ENV** Python environment. Note, that "autoinstall.py" is only compatible to macOS and Windows! If the installer does not work please use the YML-files instead (see below).
 
 ## Alternatively creating an environment from .yml files
 To help you creating your own anaconda environment we provide two <environment.yml> files for Windows and macOS:
