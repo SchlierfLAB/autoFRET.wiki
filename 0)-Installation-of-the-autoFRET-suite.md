@@ -18,17 +18,26 @@ $ python autoinstallBATVIZ.py
 
 ```
 
-Both installer create automatically a Python environment, pyMULTI_ENV and pyBATVIZ_ENV, respectively. Note, that the installer was only tested on macOS and Windows! Please use the YML-files instead (see below) if the installer fails.
+Both installer create automatically a Python environment (pyMULTI_ENV/pyBATVIZ_ENV). Note, that the installer were only tested on macOS and Windows! Please use the YML-files instead (see below) if the installer fails.
 
 ## Creating an environment from YML-file
-To help you creating your own anaconda environment we provide a <environment.yml> file:
+Alternatively to the installation mentioned above anaconda environments can be also created via YML-files:
+
+* **pyMULTI_ENV.yml**
 
 * **pyBATVIZ_ENV.yml**
 
-To set up an autoFRET environment simply open the Anaconda Powershell Prompt (or the terminal) and navigate to the requirements folder of the software. Subsequently, enter: 
+To set up an environment on your measurement or analysis PC simply open the Anaconda Powershell Prompt (or the terminal) and navigate to the requirements folder of the software. Subsequently, enter: 
 
 ```bash
-$ conda env create --name pyBATVIZ_ENV --file <enviroment.yml>
+$ conda env create --name pyMULTI_ENV --file pyMULTI_ENV.yml
+
+```
+
+or
+
+```bash
+$ conda env create --name pyBATVIZ_ENV --file pyBATVIZ_ENV.yml
 
 ```
 Your new environment has the name “pyBATVIZ_ENV” (can be changed afterwards or while installing from the file). Note that instead of navigating to the file you can give as well a full path as the last statement in the bash command. 
