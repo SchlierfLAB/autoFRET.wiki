@@ -13,6 +13,7 @@ conda install -c anaconda pyserial
 Additional required libraries: 
 
 pyserial (https://anaconda.org/anaconda/pyserial)
+
 zaber-motion (https://anaconda.org/conda-forge/zaber-motion) 
 
 
