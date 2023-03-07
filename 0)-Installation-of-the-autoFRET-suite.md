@@ -5,10 +5,16 @@ The autoFRET Python software package consists of three individual applications f
 autoFRET was developed and tested on macOS Monterey and Windows 10 and should be executable on most of the systems. The software is not precompiled (in progress) and does therefore require a Python compiler. Using anaconda (https://anaconda.org) as the package manager is highly recommended. 
 
 ## Quick install
-If you have a Python compiler and Anaconda up and running on your system the easiest way to install all packages is to run "autoinstall.py". Therefore, open the Anaconda Powershell Prompt (or the terminal) and navigate to the software folder. Subsequently, enter:
+If you have a Python compiler and Anaconda up and running on your measurement and analysis PC the easiest way to install all packages is to run "autoinstallMULTI.py" on the measurement and "autoinstallBATVIZ.py" on the analysis device, respectively. Therefore, open the Anaconda Powershell Prompt (or the terminal) and navigate to the software folder. Subsequently, enter:
 
 ```bash
-$ python autoinstall.py
+$ python autoinstallMULTI.py
+
+```
+or
+
+```bash
+$ python autoinstallBATVIZ.py
 
 ```
 
