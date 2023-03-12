@@ -7,7 +7,7 @@ The software pyVIZ provides a GUI for inspection, visualization and export of an
 ### Import data
 To import the analyzed data to pyVIZ press “File” and then "Open file" in the GUI menu - alternatively use the hotkeys "Ctrl+O" or "Strg+O". Subsequently, select the parent folder of the measurement containing the individual folders of each well with BIN-files. 
 
-For evaluation of a single measurement select "Tools -> Switch to single Well" and open the .bin files contained in the individual folder (_e.g._ of an individual well).
+For evaluation of a single measurement select "Tools" -> Switch to "Single Well" and open the BIN-files contained in the individual folder (_e.g._ of an individual well).
 
 **Note:** The import of larger files can take a few seconds. In Windows the program is sometimes shown as "not responding" but will recover the moment all data is imported. This process should not take longer than 1-2 min.
 
