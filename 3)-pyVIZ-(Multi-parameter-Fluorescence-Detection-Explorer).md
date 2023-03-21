@@ -22,7 +22,7 @@ A specific single well can be selected with the slider at the bottom. It is also
 
 Shown below is the pyVIZ Settings Window with individual boxes for settings (to filter analysis data), histogram binning and correction factors. The respective options are explained in the following sections.
 
-<img width="350" alt="image" src="https://user-images.githubusercontent.com/58071484/226563102-74c1f86a-0b12-4835-83ad-6369a4431d01.png">
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/58071484/226563496-282d5826-d6a9-4408-8708-6054f7d84dff.png">
 
 #### Settings 
 
