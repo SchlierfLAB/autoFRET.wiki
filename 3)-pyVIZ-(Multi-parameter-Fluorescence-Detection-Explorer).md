@@ -16,9 +16,7 @@ Shown below is the pyVIZ Window with default settings and sample data loaded.
 On the top you can select a figure type with the drop down menu for both the single well view (left) and the multi well view (right). 
 A specific single well can be selected with the slider at the bottom. It is also possible to display a selection of single well views with the "Range" option (tick box below the slider). 
 
-https://user-images.githubusercontent.com/58071484/226562446-0fd1af37-77e6-45f4-9f8e-9ed80323bef7.png
-
-![pyVIZ 42](https://user-images.githubusercontent.com/91248594/186896093-39947208-6d5d-46b7-a3df-2cfdc02e1e3a.png)
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/58071484/226562446-0fd1af37-77e6-45f4-9f8e-9ed80323bef7.png">
 
 ### pyVIZ Settings Window 
 
