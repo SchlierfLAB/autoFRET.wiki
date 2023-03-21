@@ -97,7 +97,7 @@ Shown below is the pyVIZ Settings Window with individual boxes for settings (to 
 
 In order to save figures and the data press "Save Data" above the left panel. The window showing up looks like the following: 
 
-<img width="350" alt="image" src="https://user-images.githubusercontent.com/58071484/226564152-f0aefecd-b972-458b-a093-66b39252543b.png">
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/58071484/226564152-f0aefecd-b972-458b-a093-66b39252543b.png">
 
 Here you can select if you want to save the data of the current view "Save Current" or if you want to save the data of all views "Save All". Both options will create a single .csv file in a folder to be specified by the user. The "Save RAW" option will save the raw measurement data. Furthermore figures can be saved in .png and .eps format. **Note** that a **single** figure will be saved when "Save Current is selected". If "Save All" is selected a folder will be created and figures for **all** wells will be saved. If you save data you will be ask to enter a name for the settings file as well. The file will be placed in the same folder as the data is saved in. It can later be uploaded with "Tools -> Import Settings" to be used for further analysis. 
 
