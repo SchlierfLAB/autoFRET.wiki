@@ -62,19 +62,19 @@ Shown below is the pyVIZ Settings Window with individual boxes for settings (to 
 
 #### Binning 
 
-| **Size** | explain
+| **Size** | Size of histogram bins.
 
-| **Offset** | explain
+| **Offset** | Bin offset.
 
 #### Correction Factors 
 
-| **Gamma** | Detectión effciency correction factor between donor and acceptor according to Kudryavtsev _et al._, 2012.  
+| **Gamma** | Correction factor accounting for differences in quantum yield and detection efficiency.
 
-| **Beta** | Corrects for spectral crosstalk, _i.e._ leakage of donor fluorescence to the acceptor channel according to Kudryavtsev _et al._, 2012.  
+| **Beta** | Correction of spectral crosstalk (i.e., leakage of donor fluorescence to the acceptor detection channel).  
 
-| **Alpha** | Corrects for direct excitation of the acceptor fluorophore by the donor laser according to Kudryavtsev _et al._, 2012.
+| **Alpha** | Correction of direct excitation of the acceptor fluorophore by the donor laser.
 
-| **Delta** | explain
+| **Delta** | Correction of different laser intensities.
 
 | **g(GG)** | explain
 
