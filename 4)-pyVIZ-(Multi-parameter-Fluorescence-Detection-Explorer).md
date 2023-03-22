@@ -42,9 +42,9 @@ Shown below is the pyVIZ Settings Window with individual boxes for settings (to 
 
 | **TB** | (ms) Burst duration. 
 
-| **rDD** | Corrected fluorescence anistropy of the donor photons after donor excitation. 
+| **rDD** | Corrected steady-state fluorescence anistropy of the donor photons after donor excitation. 
 
-| **rAA** | Corrected fluorescence anistropy of the acceptor photons after acceptor excitation.
+| **rAA** | Corrected steady-state fluorescence anistropy of the acceptor photons after acceptor excitation.
 
 | **E** | Corrected FRET efficiency.
 
@@ -52,13 +52,13 @@ Shown below is the pyVIZ Settings Window with individual boxes for settings (to 
 
 | **NAA** | Number of acceptor photons after acceptor excitation.
 
-| **NDA** | Filters fluorescence bursts by amount of acceptor photons after donor excitation.
+| **NDA** | Number of acceptor photons after donor excitation.
 
-| **NDD** | Filters fluorescence bursts by amount of donor photons after donor excitation.
+| **NDD** | Number of donor photons after donor excitation.
 
-| **NG + NR** | Filters fluorescence bursts by sum of donor and acceptor photons after donor excitation.
+| **NDD + NDA** | Total number of photons after donor excitation.
 
-| **NG / NR** | Filters fluorescence bursts by ratio of donor and acceptor photons after donor excitation.
+| **ln(SD/SA)** | Filters fluorescence bursts by ratio of donor and acceptor photons after donor excitation.
 
 #### Binning 
 
