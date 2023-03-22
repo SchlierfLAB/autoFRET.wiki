@@ -73,7 +73,7 @@ Shown below is the pyVIZ Settings Window with individual boxes for settings (to 
 
 | **NDD + NDA** | Total number of photons after donor excitation.
 
-| **ln(SDD/SDA)** | Logarithmic uncorrected ratio of FRET affected intensities.
+| **ln(SDD/SDA)** | Logarithm of the raw intensity ratio of donor and acceptor emission after donor excitation.
 
 #### Binning 
 
