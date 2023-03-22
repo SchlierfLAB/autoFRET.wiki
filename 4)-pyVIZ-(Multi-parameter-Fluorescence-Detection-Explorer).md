@@ -4,6 +4,21 @@ The software pyVIZ provides a GUI for inspection, visualization and export of an
 
 ## Quick start guides
 
+In the activated environment 
+
+```bash
+$ conda activate pyBATVIZ_ENV
+
+```
+
+
+start pyBAT with
+
+```bash
+$ python pyVIZ.py
+
+```
+
 ### Import data
 To import the analyzed data of a full multiwell measurement press “File” and then "Open file" in the GUI menu - alternatively use the hotkeys "Ctrl+O" or "Strg+O". Subsequently, select the parent folder of the measurement containing all sub-folders with BIN-files. For evaluation of a single measurement select "Tools" -> Switch to "Single Well" and open the BIN-files of the measurment folder (_e.g._ of an individual well).
 
