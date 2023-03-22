@@ -30,31 +30,31 @@ Shown below is the pyVIZ Settings Window with individual boxes for settings (to 
 
 | **FRET-2CDE** | Kernel-density based FRET efficiency fluctuation [1].
 
-| **|TDX - TAA|** | (ms) Difference between the burst average macrotime after donor and after acceptor excitation [2].
+| **|TDX - TAA|** | (ms) Absolute difference between the burst averaged macrotime after donor and after acceptor excitation [2].
 
-| **mol.Bright.** | (kHz) Molecular brightness filter per burst.
+| **mol.Bright.** | (kHz) Total molecular brightness per burst.
 
-| **Tau_D(A)** | Filter for donor lifetime (in ns) in presence of the acceptor fluorophore.
+| **Tau_D(A)** | (ns) Fluorescence lifetime of the donor.
 
-| **Tau_A** | Filter for acceptor lifetime (in ns).
+| **Tau_A** | (ns) Fluorescence lifetime of the acceptor.
 
-| **S ** | Filters fluorescence bursts by fluorophore stoichiometry, calculated for each burst by dividing the number of photons recorded during donor excitation by the overall number of photons after donor and accceptor laser excitation.
+| **S** | Corrected fluorescence stoichiometry (i.e., fraction of photons originating from donor excitation).
 
-| **TB** | Filters fluorescence bursts by burst duration (in ms). 
+| **TB** | (ms) Burst duration. 
 
-| **rGG** | explain
+| **rDD** | Corrected fluorescence anistropy of the donor photons after donor excitation. 
 
-| **rRR** | explain
+| **rAA** | Corrected fluorescence anistropy of the acceptor photons after acceptor excitation.
 
-| **E** | Filters fluorescence bursts by FRET efficiency.
+| **E** | Corrected FRET efficiency.
 
-| **N** | Filters fluorescence bursts by total amount of all photons in all channels (both donor and acceptor).
+| **N** | Total number of photons per burst.
 
-| **NR0** | Filters fluorescence bursts by amount of acceptor photons after acceptor excitation.
+| **NAA** | Number of acceptor photons after acceptor excitation.
 
-| **NR** | Filters fluorescence bursts by amount of acceptor photons after donor excitation.
+| **NDA** | Filters fluorescence bursts by amount of acceptor photons after donor excitation.
 
-| **NG** | Filters fluorescence bursts by amount of donor photons after donor excitation.
+| **NDD** | Filters fluorescence bursts by amount of donor photons after donor excitation.
 
 | **NG + NR** | Filters fluorescence bursts by sum of donor and acceptor photons after donor excitation.
 
