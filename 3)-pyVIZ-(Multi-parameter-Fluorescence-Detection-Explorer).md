@@ -24,15 +24,15 @@ Shown below is the pyVIZ Settings Window with individual boxes for settings (to 
 
 <img width="503" alt="image" src="https://user-images.githubusercontent.com/58071484/226563496-282d5826-d6a9-4408-8708-6054f7d84dff.png">
 
-#### Settings 
+#### Filter settings
 
-| **ALEX-2CDE** | Kernel-density based brightness ratio filter [1].
+| **ALEX-2CDE** | Kernel-density based brightness ratio [1].
 
-| **FRET-2CDE** | Kernel-density based FRET efficiency fluctuation filter [1].
+| **FRET-2CDE** | Kernel-density based FRET efficiency fluctuation [1].
 
-| **|TDX - TAA|** | Difference between the burst average macrotime after donor and after acceptor excitation [2].
+| **|TDX - TAA|** | (ms) Difference between the burst average macrotime after donor and after acceptor excitation [2].
 
-| **molBright** | explain
+| **mol.Bright.** | (kHz) Molecular brightness filter per burst.
 
 | **Tau_D(A)** | Filter for donor lifetime (in ns) in presence of the acceptor fluorophore.
 
