@@ -1,6 +1,6 @@
 ## About pyVIZ
 
-The software pyVIZ provides a GUI for inspection, visualization and export of analysis results from pyBAT (see 2.1/2.2). Several options are provided for visualizing extracted MFD parameters, _e.g._ 2D histograms for multiwell overviews or scatter plots for cross correlation of two parameters. Additionally, a vast number of filter options like ALEX-2CDE and FRET-2CDE facilitates data interpretation, like _e.g._, the extraction of double-labeled molecules and the identification of conformational dynamics. Furthermore, the application holds the opportunity to export filtered data in CSV-files and plots in SVG and PNG format.
+The software pyVIZ provides a GUI for inspection, visualization and export of analysis results from pyBAT (see 3.1/3.2). Several options are provided for visualizing extracted MFD parameters, _e.g._ 2D histograms for multiwell overviews or scatter plots for cross correlation of two parameters. Additionally, a vast number of filter options like ALEX-2CDE and FRET-2CDE facilitates data interpretation, like _e.g._, the extraction of double-labeled molecules and the identification of conformational dynamics. Furthermore, the application holds the opportunity to export filtered data in CSV-files and plots in SVG and PNG format.
 
 ## Quick start guides
 
