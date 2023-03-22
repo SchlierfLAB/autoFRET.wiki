@@ -47,7 +47,7 @@ Shown below is the pyVIZ Settings Window with individual boxes for settings (to 
 
 | **|TDX - TAA|** | (ms) Absolute difference between the burst averaged macrotime after donor and after acceptor excitation [2].
 
-| **mol.Bright.** | (kHz) Total molecular brightness per burst.
+| **mol.Bright.** | (Counts/ms) Total molecular brightness per burst.
 
 | **Tau_D(A)** | (ns) Fluorescence lifetime of the donor.
 
@@ -83,27 +83,27 @@ Shown below is the pyVIZ Settings Window with individual boxes for settings (to 
 
 #### Correction Factors 
 
-| **Gamma** | Correction factor accounting for differences in quantum yield and detection efficiency.
+| **Gamma** | Correction factor accounting for differences in quantum yield and detection efficiency of the donor and acceptor.
 
 | **Beta** | Correction of spectral crosstalk (i.e., leakage of donor fluorescence to the acceptor detection channel).  
 
 | **Alpha** | Correction of direct excitation of the acceptor fluorophore by the donor laser.
 
-| **Delta** | Correction of different laser intensities.
+| **Delta** | Correction factor accounting for differences in excitation intensity and cross-section of the donor and acceptor.
 
-| **g(GG)** | explain
+| **g(DD)** | Correction factor accounting for different detection efficiency in the parallel and perpendicular detection channel of the donor.
 
-| **g(RR)** | explain
+| **g(AA)** | Correction factor accounting for different detection efficiency in the parallel and perpendicular detection channel of the acceptor.
 
-| **BG** | explain
+| **BDD** | (Counts/ms) Mean background globally applied to the donor intensity after donor excitation.
 
-| **BR** | explain
+| **BDA** | (Counts/ms) Mean background globally applied to the acceptor intensity after donor excitation.
 
-| **BR0** | explain
+| **BAA** | (Counts/ms) Mean background globally applied to the acceptor intensity after acceptor excitation.
 
-#### GroupBox 
 
-| **TauD(0)** | Filter for donor lifetime (in ns) in absence of the acceptor fluorophore.
+
+| **TauD(0)** | (ns) Fluorescence lifetime of the donor in absence of the acceptor (i.e., donor only lifetime).
 
 | **Refresh** | Updates all views with the current settings.
 
