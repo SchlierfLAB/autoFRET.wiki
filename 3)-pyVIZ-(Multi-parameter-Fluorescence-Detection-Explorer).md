@@ -26,11 +26,11 @@ Shown below is the pyVIZ Settings Window with individual boxes for settings (to 
 
 #### Settings 
 
-| **ALEX-2CDE** | Brightness filter using kernel-density based score ALEX-2CDE as described by Tomov _et al._ 2012. 
+| **ALEX-2CDE** | Kernel-density based brightness ratio filter [1].
 
-| **FRET-2CDE** | FRET fluctuation filter (interconversion dynamics) using kernel-density based score FRET-2CDE as described by Tomov _et al._ 2012. 
+| **FRET-2CDE** | Kernel-density based FRET efficiency fluctuation filter [1].
 
-| **TGX - TRR** | explain
+| **|TDX - TAA|** | Difference between the burst average macrotime after donor and after acceptor excitation [2].
 
 | **molBright** | explain
 
