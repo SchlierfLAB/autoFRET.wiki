@@ -1,6 +1,6 @@
 ## Example data
 
-96 well repeat of 9- and 21-bp DNA ruler &rarr; http://dx.doi.org/10.25532/OPARA-202
+96 well-plate measurement of a mixture of dsDNA with 9- and 21-bp distance between donor and acceptor &rarr; http://dx.doi.org/10.25532/OPARA-202
 
 DNA hairpin hpT5 opening and closing dynamics &rarr; http://dx.doi.org/10.25532/OPARA-206
 
