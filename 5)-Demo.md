@@ -1,16 +1,14 @@
 ## Example data
 
-**DNA ruler:** 96 well-plate measurement of a mixture of dsDNA with 9- and 21-bp distance between donor and acceptor &rarr; http://dx.doi.org/10.25532/OPARA-202
+Multiwell-plate measurement of a mixture of dsDNA with 9- and 21-bp distance between donor and acceptor &rarr; http://dx.doi.org/10.25532/OPARA-202
 
-**Haiprin dynamics:** 96 well-plate DNA hairpin hpT5 opening and closing dynamics &rarr; http://dx.doi.org/10.25532/OPARA-206
+Multiwell-plate measurement of the DNA hairpin hpT5 opening and closing dynamics &rarr; http://dx.doi.org/10.25532/OPARA-206
 
-Denaturing of S6 &rarr; http://dx.doi.org/10.25532/OPARA-209
+Multiwell-plate measurement of S6 dentauration &rarr; http://dx.doi.org/10.25532/OPARA-209
 
-SSB + RecA
-http://dx.doi.org/10.25532/OPARA-205
+Multiwell-plate measurement of SSB interaction with ssDNA dT70 and competitive/cooperative interaction of RecA and SSB with ssDNA dT70 &rarr; http://dx.doi.org/10.25532/OPARA-205
 
-CFTR
-http://dx.doi.org/10.25532/OPARA-207
+Multiwell-plate measurement of CFTR TM3/4 drug screening &rarr; http://dx.doi.org/10.25532/OPARA-207
 
 ## Raw data analysis with pyBAT
 
