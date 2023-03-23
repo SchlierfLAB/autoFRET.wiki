@@ -1,5 +1,20 @@
 ## Example data
 
+DNA ruler measurement containing 9 and 21 bp 
+http://dx.doi.org/10.25532/OPARA-202
+
+DNA hairpin dynamics
+http://dx.doi.org/10.25532/OPARA-206
+
+S6 denaturation
+http://dx.doi.org/10.25532/OPARA-209
+
+SSB + RecA
+http://dx.doi.org/10.25532/OPARA-205
+
+CFTR
+http://dx.doi.org/10.25532/OPARA-207
+
 ## Raw data analysis with pyBAT
 
 Raw data analysis with pyBAT. Execute the main analysis file “pyBAT.py” with the active conda environment “pyBATVIZ_ENV” (set as interpreter). Open “File“ in the menue and select “Open file“. Press on the folder icon next to “Drag ht3 File”, navigate to the “DNA_Ruler_DEMO/DNA_Ruler/A01” folder, and select the raw data file “A01_0.ht3”. Press the folder icon next to “Drag first hhd File”, navigate to the requirements folder, and select the IRF file “IRF_L530_EryB_KI_X.hhd“. Press the folder icon next to “Drag second hhd File”, navigate to the requirements folder, and select the IRF file “IRF_L640_ATTO655_KI.hhd“. After the fluorescence decays are loaded, adjust the IRF (grey lines) positions using the plus and minus below the plots. As a next step, press the "DD + DA" button and select the time window (channels) of the donor/acceptor emission after donor excitation using the cross hair in the first panel (in our case channel 50 to 1200). Subsequently, press the "AA" button and define the time window (channels) of the acceptor emission after acceptor excitation in the second panel (in our case channel 1250 to 2500). Before starting the analysis, set the upper inter-photon threshold for burst search to IPT_Burst=0.3 ms, the lower inter-photon time threshold for background estimation to IPT_BG=0.03 and the threshold for the total number of photons to Nph=50. After pressing “Refresh“, around 947 bursts and 509 background regions should be detected in the time trace (lower panel). Finally, press the “Analyze“ button and select the “DNA_Ruler_DEMO/DNA_Ruler” folder.
