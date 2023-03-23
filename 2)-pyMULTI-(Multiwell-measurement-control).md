@@ -13,9 +13,9 @@ The port selected last is marked with a *. If the desired port is not listed, pl
 
 ## pyMULTI 
 
-![image](https://user-images.githubusercontent.com/91248594/223433641-83124e53-b7c2-488f-b1b3-c35ff816ee4f.png)
-
 Before using pyMULTI for the first time define the “Home” position by centering the objective in well A01 and press the “Set home position”. In order to select wells for the measurement, press and hold the left mouse key and mark the wells of interest. All output files will be written to a folder specified in "Folder directory". For each well, a subfolder is created (e.g. A01, A02, ... ,H10 , H11, H12), and filled with the measured raw data in HT3-format.
+
+![image](https://user-images.githubusercontent.com/91248594/223433641-83124e53-b7c2-488f-b1b3-c35ff816ee4f.png)
 
 Further settings are: 
 - Measurement time: Time at each well in minutes
