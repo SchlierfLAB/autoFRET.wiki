@@ -1,12 +1,10 @@
 ## Example data
 
-96 well repeat of 9- and 21-bp DNA ruler &rarr; http://dx.doi.org/10.25532/OPARA-202|
+96 well repeat of 9- and 21-bp DNA ruler &rarr; http://dx.doi.org/10.25532/OPARA-202
 
-DNA hairpin dynamics
-http://dx.doi.org/10.25532/OPARA-206
+DNA hairpin hpT5 opening and closing dynamics &rarr; http://dx.doi.org/10.25532/OPARA-206
 
-S6 denaturation
-http://dx.doi.org/10.25532/OPARA-209
+Denaturing of S6 &rarr; http://dx.doi.org/10.25532/OPARA-209
 
 SSB + RecA
 http://dx.doi.org/10.25532/OPARA-205
