@@ -28,9 +28,9 @@ Execute the main visualization file “pyVIZ.py” with the active conda environ
 
 The run time was evaluated for a 96 well measurement containing roughly 8GB of data.
 
-MacOS: MacBook pro with an M1 pro 8 core CPU and 16GB memory (no SMT)
-Windows: Workstation 1 with an Intel Xeon E3-1270 4 core CPU and 32GB memory (SMT)
-Windows: Workstation 2 with an Intel i7-8700k 6 core CPU and 32GB memory (SMT)
+MacOS: MacBook pro with an M1 pro 8 core CPU and 16GB memory (no SMT)  
+Windows: Workstation 1 with an Intel Xeon E3-1270 4 core CPU and 32GB memory (SMT)  
+Windows: Workstation 2 with an Intel i7-8700k 6 core CPU and 32GB memory (SMT)  
 
 | Tool | MacBook pro | Windows Workstation 1 | Windows Workstation 2 |
 |---------------------|-------------|-----------------------|-----------------------|
