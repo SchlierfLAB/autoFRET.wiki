@@ -1,7 +1,6 @@
 ## Example data
 
-DNA ruler measurement containing 9 and 21 bp 
-http://dx.doi.org/10.25532/OPARA-202
+96 well repeat of 9- and 21-bp DNA ruler -> http://dx.doi.org/10.25532/OPARA-202
 
 DNA hairpin dynamics
 http://dx.doi.org/10.25532/OPARA-206
