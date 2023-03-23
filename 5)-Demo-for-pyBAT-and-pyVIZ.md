@@ -38,4 +38,4 @@ Windows: Workstation 2 with an Intel i7-8700k 6 core CPU and 32GB memory (SMT)
 | pyBAT 7 processes | 3 Hours | 13 Hours | - |
 | pyBAT 11 processes | - | - | 7.3 Hours |
 
-The loading of the analyzed data into pyVIZ can take some seconds to a few minutes depending on the accesebility of the data (local or server) and the memory of the computer.
+The loading of the analyzed data into pyVIZ can take some seconds to a few minutes depending on the accesebility of the data (local or server) and the available memory of the system.
