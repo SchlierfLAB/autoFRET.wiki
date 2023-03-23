@@ -26,4 +26,18 @@ Execute the main visualization file “pyVIZ.py” with the active conda environ
 
 ## Expected run time 
 
-On a common desktop computer, the data analysis of the example files should not take longer than 5 minutes. Visualization of the demo data with pyVIZ should take not more than some seconds.
+The run time was evaluated for a 96 well measurement containing roughly 8GB of data.
+
+Systems:
+
+    MacOS: MacBook pro with an M1 pro 8 core CPU and 16GB memory (no SMT)
+    Windows: Workstation 1 with an Intel Xeon E3-1270 4 core CPU and 32GB memory (SMT)
+    Windows: Workstation 2 with an Intel i7-8700k 6 core CPU and 32GB memory (SMT)
+
+| Tool | MacBook pro | Windows Workstation 1 | Windows Workstation 2 |
+|---------------------|-------------|-----------------------|-----------------------|
+| pyBAT 1 process | 24 Hours | - | - |
+| pyBAT 7 processes | 3 Hours | 13 Hours | - |
+| pyBAT 11 processes | - | - | 7.3 Hours |
+
+The loading of the analyzed data into pyVIZ can take some seconds to a few minutes depending on the accesebility of the data (local or server) and the memory of the computer.
