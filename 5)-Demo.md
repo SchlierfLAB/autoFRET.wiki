@@ -1,8 +1,8 @@
 ## Example data
 
-96 well-plate measurement of a mixture of dsDNA with 9- and 21-bp distance between donor and acceptor &rarr; http://dx.doi.org/10.25532/OPARA-202
+**DNA ruler:** 96 well-plate measurement of a mixture of dsDNA with 9- and 21-bp distance between donor and acceptor &rarr; http://dx.doi.org/10.25532/OPARA-202
 
-DNA hairpin hpT5 opening and closing dynamics &rarr; http://dx.doi.org/10.25532/OPARA-206
+**Haiprin dynamics:** 96 well-plate DNA hairpin hpT5 opening and closing dynamics &rarr; http://dx.doi.org/10.25532/OPARA-206
 
 Denaturing of S6 &rarr; http://dx.doi.org/10.25532/OPARA-209
 
