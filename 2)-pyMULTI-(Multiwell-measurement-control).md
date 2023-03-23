@@ -13,18 +13,14 @@ The port selected last is marked with a *. If the desired port is not listed, pl
 
 ## pyMULTI 
 
-The full layout of pyMULTI is shown below: 
-
 ![image](https://user-images.githubusercontent.com/91248594/223433641-83124e53-b7c2-488f-b1b3-c35ff816ee4f.png)
 
-The user can select a specific well in the right panel and set it as the "Home" position by pressing "Set home position". Afterward, the stage will be moved to this position when "Home" gets pressed. Selecting a well and pressing "Move to position" afterward will move the stage to the selected position. 
-Press and hold the left mouse key to select multiple wells which will be subsequentially measured after "Start measurement" is pressed. 
-All output files will be written to a folder specified in "Folder directory" by pressing "Browse" and selecting a directory. For each well, a subfolder is created (e.g. A01, A02, ... ,H10 , H11, H12), and corresponding data is written to it. 
+Before using pyMULTI for the first time define the “Home” position by centering the objective in well A01 and press the “Set home position”. In order to select wells for the measurement, press and hold the left mouse key and mark the wells of interest. All output files will be written to a folder specified in "Folder directory". For each well, a subfolder is created (e.g. A01, A02, ... ,H10 , H11, H12), and filled with the measured raw data in HT3-format.
 
 Further settings are: 
 - Measurement time: Time at each well in minutes
-- Position limits: Limits in which the stage can be moved to prevent potential collisions. Dependent on the specific setup. By default, there are no limits from the software side. 
-- Measurement comment: Will create a text file in the measurement folder containing the comment that is typed in by the user
+- Position limits: Limits in which the stage can be moved to prevent potential collisions. Note: By default, there are no limits set. 
+- Measurement comment: Will create a text file in the measurement folder containing the comment for documentation purpose.
 
 
 
